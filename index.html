@@ -1,0 +1,457 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Alex Mimura — Full Stack Operator</title>
+    <meta
+      name="description"
+      content="Alex Mimura — full stack operator and strategist. Helping companies decide what to build, how to grow, and how to stay agile doing it."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,300..600;1,300..500&family=JetBrains+Mono:ital,wght@0,400..600;1,400..500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="spotlight" aria-hidden="true"></div>
+    <div class="grain" aria-hidden="true"></div>
+
+    <a class="skip" href="#about">Skip to content</a>
+
+    <main class="shell">
+      <!-- ─────────────  LEFT: sticky identity + nav  ───────────── -->
+      <aside class="rail">
+        <div class="rail__top">
+          <header>
+            <h1 class="name">Alex Mimura</h1>
+            <p class="role">Full Stack Operator</p>
+            <p class="rail__currently">
+              <span class="hero__dot" aria-hidden="true"></span>
+              Currently at
+              <a href="https://www.intuit.com" target="_blank" rel="noopener">Intuit</a>
+            </p>
+            <div class="rail__contact">
+              <span class="rail__contact-label">Contact</span>
+            <ul class="socials" aria-label="Contact links">
+              <li>
+                <a
+                  class="social social--linkedin"
+                  href="https://www.linkedin.com/in/alexmimura/"
+                  target="_blank"
+                  rel="noopener"
+                  aria-label="LinkedIn"
+                  title="LinkedIn"
+                >
+                  <!-- LinkedIn brand mark -->
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M20.447 20.452H16.9v-5.569c0-1.328-.026-3.036-1.85-3.036-1.851 0-2.134 1.445-2.134 2.94v5.665H9.37V9h3.414v1.561h.049c.476-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 1 1 0-4.124 2.062 2.062 0 0 1 0 4.124zM7.114 20.452H3.556V9h3.558v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                  </svg>
+                </a>
+              </li>
+            </ul>
+            </div>
+          </header>
+
+          <nav class="nav" aria-label="In-page navigation">
+            <ul>
+              <li>
+                <a href="#about" class="nav__link is-active" data-nav="about">
+                  <span class="nav__line"></span>
+                  <span class="nav__label">About</span>
+                </a>
+              </li>
+              <li>
+                <a href="#principles" class="nav__link" data-nav="principles">
+                  <span class="nav__line"></span>
+                  <span class="nav__label">Principles</span>
+                </a>
+              </li>
+              <li>
+                <a href="#experience" class="nav__link" data-nav="experience">
+                  <span class="nav__line"></span>
+                  <span class="nav__label">Experience</span>
+                </a>
+              </li>
+              <li>
+                <a href="#projects" class="nav__link" data-nav="projects">
+                  <span class="nav__line"></span>
+                  <span class="nav__label">Projects</span>
+                </a>
+              </li>
+            </ul>
+          </nav>
+        </div>
+      </aside>
+
+      <!-- ─────────────  RIGHT: scrolling content  ───────────── -->
+      <div class="scroll">
+        <!-- About -->
+        <section id="about" class="section" aria-labelledby="about-title">
+          <div class="section__sticky-heading">
+            <h2 id="about-title" class="section__eyebrow"><span>01</span> About</h2>
+          </div>
+
+          <div class="about-lead">
+            <h3 class="about-lead__title">
+              Building better <em>operations</em>,<br />
+              products, and <em>outcomes</em>.
+            </h3>
+            <div class="about-lead__art" aria-hidden="true">
+              <svg viewBox="0 0 400 320" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <linearGradient id="topFace" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#3b82f6" />
+                    <stop offset="100%" stop-color="#1d4ed8" />
+                  </linearGradient>
+                  <linearGradient id="leftFace" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#1e3a8a" />
+                    <stop offset="100%" stop-color="#152a63" />
+                  </linearGradient>
+                  <linearGradient id="rightFace" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#2c5be5" />
+                    <stop offset="100%" stop-color="#1e40af" />
+                  </linearGradient>
+                </defs>
+
+                <!-- orbit ellipse (centered on middle slab) -->
+                <ellipse cx="200" cy="160" rx="180" ry="72" fill="none" stroke="rgba(148,163,184,.35)" stroke-dasharray="3 5" />
+
+                <!-- Slab 1: STRATEGY (top) -->
+                <polygon points="200,30 280,65 200,100 120,65" fill="url(#topFace)" />
+                <polygon points="120,65 120,88 200,123 200,100" fill="url(#leftFace)" />
+                <polygon points="280,65 280,88 200,123 200,100" fill="url(#rightFace)" />
+                <text x="200" y="73" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="12" font-weight="500" fill="#f1f5f9" letter-spacing="2.5">STRATEGY</text>
+
+                <!-- Slab 2: PRODUCT (middle) -->
+                <polygon points="200,128 280,163 200,198 120,163" fill="url(#topFace)" />
+                <polygon points="120,163 120,186 200,221 200,198" fill="url(#leftFace)" />
+                <polygon points="280,163 280,186 200,221 200,198" fill="url(#rightFace)" />
+                <text x="200" y="171" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="12" font-weight="500" fill="#f1f5f9" letter-spacing="2.5">PRODUCT</text>
+
+                <!-- Slab 3: OPERATIONS (bottom) -->
+                <polygon points="200,226 280,261 200,296 120,261" fill="url(#topFace)" />
+                <polygon points="120,261 120,284 200,319 200,296" fill="url(#leftFace)" />
+                <polygon points="280,261 280,284 200,319 200,296" fill="url(#rightFace)" />
+                <text x="200" y="269" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="12" font-weight="500" fill="#f1f5f9" letter-spacing="2.5">OPERATIONS</text>
+
+                <!-- HI satellite (left) -->
+                <line x1="120" y1="163" x2="72" y2="175" stroke="rgba(148,163,184,.4)" stroke-dasharray="2 4" />
+                <circle cx="55" cy="175" r="18" fill="none" stroke="rgba(125,211,252,.65)" stroke-width="1" />
+                <text x="55" y="180" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="11" font-weight="500" fill="#bae6fd" letter-spacing="1">HI</text>
+                <text x="55" y="211" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="8" fill="#94a3b8" letter-spacing="1.5">HUMAN</text>
+                <text x="55" y="222" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="8" fill="#94a3b8" letter-spacing="1.5">INTELLIGENCE</text>
+
+                <!-- AI satellite (right) -->
+                <line x1="280" y1="163" x2="328" y2="175" stroke="rgba(148,163,184,.4)" stroke-dasharray="2 4" />
+                <circle cx="345" cy="175" r="18" fill="none" stroke="rgba(125,211,252,.65)" stroke-width="1" />
+                <text x="345" y="180" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="11" font-weight="500" fill="#bae6fd" letter-spacing="1">AI</text>
+                <text x="345" y="211" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="8" fill="#94a3b8" letter-spacing="1.5">ARTIFICIAL</text>
+                <text x="345" y="222" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="8" fill="#94a3b8" letter-spacing="1.5">INTELLIGENCE</text>
+              </svg>
+            </div>
+          </div>
+
+          <div class="prose">
+            <p>
+              I'm Alex — <em>New York born, Hawaii raised, San Diego based.</em>
+              Dad of one and serial coast-hopper. Martial artist, explorer,
+              and active learner at heart. ENTP.
+            </p>
+            <p>
+              I help companies answer three hard questions:
+              <span class="pill">what to build</span>,
+              <span class="pill">how to grow sustainably</span>, and
+              <span class="pill">how to stay agile doing it</span>. For most of my
+              career, that's been in service of one mission — helping people
+              make better money decisions and achieve better money outcomes.
+            </p>
+
+            <h3 class="prose__h">A few things I do well</h3>
+            <ul class="do-well">
+              <li>Operate at any altitude, from strategy to execution.</li>
+              <li>Turn ambiguity into structure — the messier, the more fun.</li>
+              <li>Connect the dots so the right things find each other.</li>
+              <li>Bring discipline to teams and measurable impact to outcomes.</li>
+              <li>Build scalable, AI-forward systems.</li>
+            </ul>
+
+            <h3 class="prose__h">Companies I've worked with</h3>
+            <ul class="company-logos" aria-label="Companies I've worked with">
+              <li>
+                <a href="https://turbotax.intuit.com/" target="_blank" rel="noopener" aria-label="TurboTax" data-name="TurboTax" data-industry="Fintech · Tax">
+                  <img src="assets/Logos/TurboTax-logo.png" alt="TurboTax" loading="lazy" />
+                </a>
+              </li>
+              <li>
+                <a href="https://www.creditkarma.com/" target="_blank" rel="noopener" aria-label="Credit Karma" data-name="Credit Karma" data-industry="Fintech · Consumer Finance">
+                  <img src="assets/Logos/CreditKarma.svg" alt="Credit Karma" loading="lazy" />
+                </a>
+              </li>
+              <li>
+                <a href="https://public.com/" target="_blank" rel="noopener" aria-label="Public.com" data-name="Public.com" data-industry="Fintech · Investing">
+                  <img src="assets/Logos/Public-Logo.png" alt="Public.com" loading="lazy" />
+                </a>
+              </li>
+              <li>
+                <a href="https://www.pwc.com/" target="_blank" rel="noopener" aria-label="PwC" data-name="PwC" data-industry="Professional Services · Consulting">
+                  <img src="assets/Logos/pricewaterhousecoopers-pwc-logo-png_seeklogo-619359.png" alt="PwC" loading="lazy" />
+                </a>
+              </li>
+              <li>
+                <a href="https://www.bd.com/" target="_blank" rel="noopener" aria-label="BD" data-name="Becton Dickinson" data-industry="Medical Technology">
+                  <img src="assets/Logos/Becton_Dickinson_logo.svg.webp" alt="BD" loading="lazy" />
+                </a>
+              </li>
+              <li>
+                <a href="https://www.yum.com/" target="_blank" rel="noopener" aria-label="Yum! Brands" data-name="Yum! Brands" data-industry="Restaurants · QSR">
+                  <img src="assets/Logos/yum-brands-logo-svg-vector.svg" alt="Yum! Brands" loading="lazy" />
+                </a>
+              </li>
+              <li>
+                <a href="https://west.global/" target="_blank" rel="noopener" aria-label="West Global" data-name="West Global" data-industry="Venture Capital">
+                  <img src="assets/Logos/West%20Ventures.png" alt="West Global" loading="lazy" />
+                </a>
+              </li>
+              <li>
+                <a href="https://endeavor.org/catalyst/" target="_blank" rel="noopener" aria-label="Endeavor Catalyst" data-name="Endeavor Catalyst" data-industry="Impact Investing · Non-profit">
+                  <img src="assets/Logos/Endeavor%20Png.png" alt="Endeavor Catalyst" loading="lazy" />
+                </a>
+              </li>
+              <li>
+                <a href="https://sweeten.com/" target="_blank" rel="noopener" aria-label="Sweeten" data-name="Sweeten" data-industry="Marketplace · Home Renovation">
+                  <img src="assets/Logos/sweeten-logo-2-1.png" alt="Sweeten" loading="lazy" />
+                </a>
+              </li>
+            </ul>
+          </div>
+        </section>
+
+        <!-- Principles -->
+        <section id="principles" class="section" aria-labelledby="principles-title">
+          <div class="section__sticky-heading">
+            <h2 id="principles-title" class="section__eyebrow"><span>02</span> Principles</h2>
+          </div>
+
+          <p class="prose lede">
+            The ones I care about most, right now.
+          </p>
+
+          <ol class="principles">
+            <li>
+              <span class="principles__title">Always be the student.</span>
+              <span class="principles__body">Learning is the only skill that upgrades all the others.</span>
+            </li>
+            <li>
+              <span class="principles__title">Done beats perfect.</span>
+              <span class="principles__body">Perfect is a moving target. Done is a foundation you can build on.</span>
+            </li>
+            <li>
+              <span class="principles__title">Do the hard things.</span>
+              <span class="principles__body">Downhill is easy. You're made on the climb.</span>
+            </li>
+            <li>
+              <span class="principles__title">Move with urgency and intention.</span>
+              <span class="principles__body">Fast without direction is just noise.</span>
+            </li>
+            <li>
+              <span class="principles__title">Keep it simple, stupid.</span>
+              <span class="principles__body">If it's hard to explain, it's probably too complicated.</span>
+            </li>
+            <li>
+              <span class="principles__title">Sweat the details.</span>
+              <span class="principles__body">The small stuff is the stuff.</span>
+            </li>
+            <li>
+              <span class="principles__title">Love the mundane as much as the exciting.</span>
+              <span class="principles__body">Most of the work is quiet. The quiet work compounds.</span>
+            </li>
+            <li>
+              <span class="principles__title">Close the loop.</span>
+              <span class="principles__body">Never leave people wondering.</span>
+            </li>
+            <li>
+              <span class="principles__title">Consistency breeds excellence.</span>
+              <span class="principles__body">Show up on the days you don't feel like it.</span>
+            </li>
+            <li>
+              <span class="principles__title">Kindness is free.</span>
+              <span class="principles__body">It costs you nothing and it's worth everything to someone else.</span>
+            </li>
+          </ol>
+        </section>
+
+        <!-- Experience -->
+        <section id="experience" class="section" aria-labelledby="experience-title">
+          <div class="section__sticky-heading">
+            <h2 id="experience-title" class="section__eyebrow"><span>03</span> Experience</h2>
+          </div>
+
+          <ol class="timeline">
+            <li class="job">
+              <div class="job__meta">
+                <span class="job__dates">2023 — Present</span>
+                <span class="job__loc">San Diego, CA</span>
+              </div>
+              <div class="job__body">
+                <h3 class="job__title">
+                  <a class="job__co" href="https://www.intuit.com" target="_blank" rel="noopener">
+                    <img class="job__logo" src="https://www.google.com/s2/favicons?domain=intuit.com&amp;sz=128" alt="" width="24" height="24" loading="lazy" />
+                    <span class="job__co-name">Intuit, Consumer Group</span>
+                  </a>
+                  <span class="job__role">Senior Business Operations Manager</span>
+                </h3>
+                <p>
+                  Run the Consumer Group's annual planning across business and
+                  tech — setting priorities, roadmaps, and resourcing that
+                  ladder to <strong>+$1B incremental growth</strong> in FY26.
+                  Revamped the operating rhythm with leadership to unlock
+                  <strong>12% revenue growth</strong> and execution against
+                  8+ company goals, and partner with finance to define annual
+                  metrics, forecasting, and senior leadership reporting.
+                </p>
+                <ul class="tags">
+                  <li>Strategy</li>
+                  <li>Annual Planning</li>
+                  <li>Operating Rhythm</li>
+                  <li>Cross-functional Ops</li>
+                </ul>
+              </div>
+            </li>
+
+            <li class="job">
+              <div class="job__meta">
+                <span class="job__dates">Oct 2025 — May 2026</span>
+                <span class="job__loc">San Diego, CA</span>
+              </div>
+              <div class="job__body">
+                <h3 class="job__title">
+                  <a class="job__co" href="https://turbotax.intuit.com" target="_blank" rel="noopener">
+                    <img class="job__logo" src="https://www.google.com/s2/favicons?domain=turbotax.intuit.com&amp;sz=128" alt="" width="24" height="24" loading="lazy" />
+                    <span class="job__co-name">Intuit · TurboTax</span>
+                  </a>
+                  <span class="job__role">Rotational Product Manager, Personalization &amp; Ecosystem Growth</span>
+                </h3>
+                <p>
+                  Led personalization and ecosystem growth across the TurboTax
+                  filer journey. Redesigned onboarding for Credit Karma filers
+                  (<strong>-8% abandonment</strong>, ~84K users) and shipped
+                  an in-refund-monitor guidance feature that drove
+                  <strong>$1.56M revenue</strong> and 10.6K completed returns.
+                  Turned a 30M+-filer post-filing surface into a growth
+                  channel via a personalized offer carousel:
+                  <strong>+80K Credit Karma MAU</strong> and
+                  <strong>+$60K LTV</strong> to QuickBooks.
+                </p>
+                <ul class="tags">
+                  <li>Product</li>
+                  <li>Personalization</li>
+                  <li>Growth</li>
+                  <li>Experimentation</li>
+                </ul>
+              </div>
+            </li>
+
+            <li class="job">
+              <div class="job__meta">
+                <span class="job__dates">Oct 2022 — Feb 2023</span>
+                <span class="job__loc">New York, NY</span>
+              </div>
+              <div class="job__body">
+                <h3 class="job__title">
+                  <a class="job__co" href="https://public.com" target="_blank" rel="noopener">
+                    <img class="job__logo" src="https://www.google.com/s2/favicons?domain=public.com&amp;sz=128" alt="" width="24" height="24" loading="lazy" />
+                    <span class="job__co-name">Public.com</span>
+                  </a>
+                  <span class="job__role">Strategy &amp; Operations Associate</span>
+                </h3>
+                <p>
+                  Drove strategy and development of a stock-basketing MVP —
+                  aligning product, design, engineering, and marketing to
+                  deliver <strong>3% WAU growth</strong> and
+                  <strong>~$1.1M incremental revenue</strong>. Grew premium
+                  subscription adoption 10% ($313K) via Braze lifecycle
+                  campaigns and led a reclaimed-funds initiative that
+                  recovered <strong>$30K in OpEx</strong>.
+                </p>
+                <ul class="tags">
+                  <li>Strategy</li>
+                  <li>Growth</li>
+                  <li>Lifecycle</li>
+                  <li>Fintech</li>
+                </ul>
+              </div>
+            </li>
+
+            <li class="job">
+              <div class="job__meta">
+                <span class="job__dates">Jun 2021 — Oct 2022</span>
+                <span class="job__loc">New York, NY</span>
+              </div>
+              <div class="job__body">
+                <h3 class="job__title">
+                  <a class="job__co" href="https://www.pwc.com" target="_blank" rel="noopener">
+                    <img class="job__logo" src="https://www.google.com/s2/favicons?domain=pwc.com&amp;sz=128" alt="" width="24" height="24" loading="lazy" />
+                    <span class="job__co-name">PwC</span>
+                  </a>
+                  <span class="job__role">Management Consulting Associate (A1 → A2)</span>
+                </h3>
+                <p>
+                  Managed three margin-improvement projects for a QSR client
+                  (<strong>$4.3M</strong> supplier/freight savings) and ran
+                  a grid-modernization assessment for a utility client
+                  (<strong>$15.6M</strong> savings, 18% faster delivery).
+                  Advised a MedTech client on a <strong>$1.2B diabetes-care
+                  de-merger</strong> — redesigning the supply chain and
+                  pricing $8.9M in TSAs to ensure a smooth spin-off.
+                </p>
+                <ul class="tags">
+                  <li>Consulting</li>
+                  <li>Operations</li>
+                  <li>Supply Chain</li>
+                  <li>M&amp;A</li>
+                </ul>
+              </div>
+            </li>
+          </ol>
+        </section>
+
+        <!-- Projects -->
+        <section id="projects" class="section" aria-labelledby="projects-title">
+          <div class="section__sticky-heading">
+            <h2 id="projects-title" class="section__eyebrow"><span>04</span> Projects</h2>
+          </div>
+
+          <div class="coming-soon">
+            <p class="prose">
+              I'm a builder by nature. It started with Legos as a kid. Then
+              pottery through middle and high school. Then IKEA furniture,
+              which is just Legos with consequences.
+            </p>
+            <p class="prose">
+              This space is for what I'm building now with AI. Coming soon
+              <span class="wink">👀</span>
+            </p>
+            <p class="prose muted">
+              <em>PS — I still build Legos. That never left.</em>
+            </p>
+          </div>
+        </section>
+
+        <footer class="foot">
+          <p>
+            Designed in a text editor, built by hand. Type set in
+            <a href="https://www.jetbrains.com/lp/mono/" target="_blank" rel="noopener">JetBrains Mono</a>
+            and
+            <a href="https://rsms.me/inter/" target="_blank" rel="noopener">Inter</a>.
+          </p>
+        </footer>
+      </div>
+    </main>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
