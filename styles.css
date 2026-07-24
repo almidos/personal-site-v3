@@ -164,6 +164,27 @@ a:hover { color: var(--coral); }
 
 .rail__top { max-width: 26rem; }
 
+.rail__identity {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+.rail__identity-text { min-width: 0; }
+.rail__identity-text .name { margin: 0; }
+.rail__identity-text .role { margin: .3rem 0 0; }
+.rail__avatar {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+  border: 1px solid var(--ink-line);
+  background: var(--ink-2);
+}
+@media (max-width: 900px) {
+  .rail__avatar { width: 48px; height: 48px; }
+}
+
 .name {
   font-family: var(--font-mono);
   font-weight: 500;
