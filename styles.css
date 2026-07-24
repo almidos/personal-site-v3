@@ -166,15 +166,16 @@ a:hover { color: var(--coral); }
 
 .rail__identity {
   display: flex;
-  align-items: center;
-  gap: 1rem;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: .75rem;
 }
 .rail__identity-text { min-width: 0; }
 .rail__identity-text .name { margin: 0; }
 .rail__identity-text .role { margin: .3rem 0 0; }
 .rail__avatar {
-  width: 72px;
-  height: 72px;
+  width: 84px;
+  height: 84px;
   border-radius: 50%;
   object-fit: cover;
   flex-shrink: 0;
@@ -182,7 +183,8 @@ a:hover { color: var(--coral); }
   background: var(--ink-2);
 }
 @media (max-width: 900px) {
-  .rail__avatar { width: 48px; height: 48px; }
+  .rail__identity { gap: .5rem; }
+  .rail__avatar { width: 56px; height: 56px; }
 }
 
 .name {
