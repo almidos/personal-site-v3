@@ -125,7 +125,7 @@ a:hover { color: var(--coral); }
   top: 0;
   height: 100vh;
   max-height: 100vh;
-  padding: clamp(1.5rem, 5vh, 4rem) 0;
+  padding: calc(clamp(2rem, 8vh, 6rem) + 12px) 0 clamp(1.5rem, 5vh, 4rem);
   display: flex;
   flex-direction: column;
   gap: 2rem;
