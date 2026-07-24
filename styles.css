@@ -125,7 +125,7 @@ a:hover { color: var(--coral); }
   top: 0;
   height: 100vh;
   max-height: 100vh;
-  padding: calc(clamp(2rem, 8vh, 6rem) + 12px) 0 clamp(1.5rem, 5vh, 4rem);
+  padding: clamp(2rem, 8vh, 6rem) 0 clamp(1.5rem, 5vh, 4rem);
   display: flex;
   flex-direction: column;
   gap: 2rem;
@@ -393,12 +393,12 @@ a:hover { color: var(--coral); }
   position: sticky;
   top: 0;
   z-index: 3;
-  padding: 1rem 0;
-  margin: -1rem 0 1.5rem;
+  padding: clamp(2rem, 8vh, 6rem) 0 1rem;
+  margin: calc(-1 * clamp(2rem, 8vh, 6rem)) 0 1.5rem;
   background: linear-gradient(
     to bottom,
     var(--ink) 0%,
-    var(--ink) 70%,
+    var(--ink) 85%,
     rgba(18, 16, 14, 0) 100%
   );
   backdrop-filter: blur(4px);
@@ -969,7 +969,13 @@ a:hover { color: var(--coral); }
 ::-webkit-scrollbar-thumb:hover { background: var(--sand-mute); }
 
 /* ---------- Reveal animation ---------- */
-.section,
+.section {
+  opacity: 0;
+  transition: opacity 700ms ease;
+}
+.section.is-visible {
+  opacity: 1;
+}
 .job,
 .principles li,
 .coming-soon {
@@ -977,7 +983,6 @@ a:hover { color: var(--coral); }
   transform: translateY(12px);
   transition: opacity 700ms ease, transform 700ms ease;
 }
-.section.is-visible,
 .job.is-visible,
 .principles li.is-visible,
 .coming-soon.is-visible {
