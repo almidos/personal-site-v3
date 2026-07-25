@@ -691,6 +691,49 @@ a:hover { color: var(--coral); }
   .principles__title { font-size: 1.05rem; }
 }
 
+/* ---------- Fun list (About) ---------- */
+.fun-list {
+  list-style: none;
+  counter-reset: f;
+  padding: 0;
+  margin: 1rem 0 0;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0;
+  border-top: 1px solid var(--ink-line);
+}
+.fun-list li {
+  counter-increment: f;
+  padding: .85rem 0 .85rem 2.5rem;
+  border-bottom: 1px solid var(--ink-line);
+  position: relative;
+}
+.fun-list li::before {
+  content: counter(f, decimal-leading-zero);
+  position: absolute;
+  left: 0;
+  top: .95rem;
+  font-family: var(--font-mono);
+  font-size: .8rem;
+  color: var(--sand-mute);
+  letter-spacing: .08em;
+}
+.fun-list__title {
+  display: inline;
+  font-family: var(--font-mono);
+  font-weight: 500;
+  font-size: 1rem;
+  color: var(--sand);
+  letter-spacing: -0.01em;
+  margin-right: .35rem;
+}
+.fun-list__body {
+  display: inline;
+  color: var(--sand-dim);
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
 /* ---------- Experience / Timeline ---------- */
 .timeline {
   list-style: none;
