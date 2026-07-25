@@ -141,7 +141,8 @@ a:hover { color: var(--coral); }
     height: auto;
     max-height: none;
     overflow: visible;
-    padding: 1rem 0 .9rem;
+    margin: calc(clamp(1.5rem, 4vw, 3rem) * -1) calc(clamp(1.25rem, 5vw, 4rem) * -1) 0;
+    padding: calc(clamp(1.5rem, 4vw, 3rem) + .25rem) clamp(1.25rem, 5vw, 4rem) 1rem;
     gap: .5rem;
     background: var(--ink);
     z-index: 20;
